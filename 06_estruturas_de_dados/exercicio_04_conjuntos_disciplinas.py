@@ -8,3 +8,15 @@ Calcule e imprima a Interseção (&) e a Diferença (-).
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+alunos_web = {"Cristiano Ronaldo", "Ryan", "João", "Maria"}
+
+alunos_banco = {"Cristiano Ronaldo", "Maria", "Pedro", "Lucas"}
+
+intersecao = alunos_web & alunos_banco
+
+diferenca = alunos_web - alunos_banco
+
+print("RESULTADO")
+print("Alunos nas duas disciplinas:", intersecao)
+print("Alunos apenas em Web:", diferenca)

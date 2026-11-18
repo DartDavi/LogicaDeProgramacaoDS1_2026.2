@@ -9,3 +9,18 @@ exibindo uma mensagem explicativa sobre imutabilidade.
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+cidades = ("Tianguá", "São Benedito")
+
+print("Cidades cadastradas:")
+print(cidades)
+
+try:
+    cidades[1] = "Ubajara"
+
+except TypeError:
+    print("\nNão foi possível alterar a cidade!")
+    print("As tuplas são imutáveis e não permitem alterações.")
+
+print("\nTupla final:")
+print(cidades)

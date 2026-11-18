@@ -10,3 +10,16 @@ ENUNCIADO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+monitores = ["Ryan Mesquita Damasceno"]
+
+monitor2 = input("Digite o nome do segundo monitor: ")
+monitores.append(monitor2)
+
+monitor3 = input("Digite o nome do terceiro monitor: ")
+monitores.append(monitor3)
+
+novo_nome = input("Digite o novo nome para o primeiro monitor: ")
+monitores[0] = novo_nome
+
+print("Lista final de monitores:")
+print(monitores)

@@ -12,3 +12,19 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+itens = ["computador", "mouse", "teclado", "mouse", "computador"]
+
+estoque = {
+    "computador": 5,
+    "mouse": 10,
+    "teclado": 3
+}
+
+itens_unicos = set(itens)
+
+print("Itens únicos:")
+print(itens_unicos)
+
+for item in itens_unicos:
+    quantidade = estoque.get(item, 0)
+    print(f"{item}: {quantidade}")
