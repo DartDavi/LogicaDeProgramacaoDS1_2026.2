@@ -1,0 +1,5 @@
+INFO Sistema iniciado
+ERROR Falha no banco de dados
+INFO Usuário conectado
+FAIL Login recusado
+ERROR Arquivo não encontrado

@@ -8,3 +8,14 @@ salve cada nota em uma nova linha do arquivo `notas_finais_2026.txt`.
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+notas = []
+
+for i in range(5):
+    nota = input(f"Digite a nota do {i + 1}º aluno: ")
+    notas.append(nota)
+
+with open("notas_finais_2026.txt", "w") as arquivo:
+    for nota in notas:
+        arquivo.write(nota + "\n")
+
+print("\nNotas salvas com sucesso!")
